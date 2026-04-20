@@ -1,0 +1,6 @@
+﻿arquivo_ou_texto_1,arquivo_ou_texto_2,similaridade_jaccard,similaridade_overlap,similaridade_sequence,qtd_tokens_texto_1,qtd_tokens_texto_2,qtd_termos_unicos_texto_1,qtd_termos_unicos_texto_2,qtd_termos_comuns,trechos_coincidentes,data_hora
+Texto 1,Texto 2,83.33,96.15,92.49,29,26,29,26,25,o sistema web permite comparar dois textos calcular a similaridade lexical e destacar os termos | na interface o usuário pode digitar o conteúdo manualmente ou enviar arquivos,2026-04-19 20:41:25
+Texto 1,Texto 2,28.21,44.0,18.48,26,25,25,25,11,a educação financeira,2026-04-19 20:41:49
+Texto 1,Texto 2,33.33,66.67,57.06,25,15,25,15,10,histórico das análises,2026-04-19 20:42:28
+Texto 1,Texto 2,5.41,11.11,33.44,22,19,21,18,2,,2026-04-19 20:42:58
+Texto 1,Texto 2,42.42,60.87,74.52,27,24,24,23,14,instala as dependências | o streamlit no terminal | o botão de comparação para,2026-04-19 20:43:17
